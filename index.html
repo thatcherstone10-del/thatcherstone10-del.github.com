@@ -1,0 +1,241 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Whales of the California Coast</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <style>
+    :root {
+      --deep: #002b5b;
+      --surf: #0077be;
+      --foam: #ffffff;
+      --sand: #f5f5dc;
+      --accent: #ffa500;
+    }
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+    body {
+      font-family: system-ui, sans-serif;
+      line-height: 1.6;
+      color: var(--deep);
+      background: var(--sand);
+    }
+    header {
+      background: var(--deep);
+      color: var(--foam);
+      padding: 3rem 1rem;
+      text-align: center;
+    }
+    header h1 {
+      font-size: 2.5rem;
+      letter-spacing: 1px;
+    }
+    header p {
+      margin-top: 0.5rem;
+      font-size: 1.1rem;
+      opacity: 0.9;
+    }
+    nav {
+      background: var(--surf);
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 1rem;
+      padding: 1rem;
+    }
+    nav a {
+      color: var(--foam);
+      text-decoration: none;
+      font-weight: 600;
+      padding: 0.5rem 1rem;
+      border-radius: 4px;
+      transition: background 0.3s;
+    }
+    nav a:hover {
+      background: rgba(0, 0, 0, 0.15);
+    }
+    section {
+      max-width: 900px;
+      margin: 2rem auto;
+      padding: 0 1rem;
+    }
+    h2 {
+      margin-bottom: 1rem;
+      color: var(--deep);
+    }
+    .species-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 1.5rem;
+      margin-top: 1.5rem;
+    }
+    .card {
+      background: var(--foam);
+      border-radius: 8px;
+      overflow: hidden;
+      box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+      display: flex;
+      flex-direction: column;
+    }
+    .card img {
+      width: 100%;
+      height: 180px;
+      object-fit: cover;
+    }
+    .card-body {
+      padding: 1rem;
+      flex: 1;
+    }
+    .card h3 {
+      margin-bottom: 0.5rem;
+      color: var(--surf);
+    }
+    .sightings {
+      background: var(--deep);
+      color: var(--foam);
+      padding: 2rem 1rem;
+      margin-top: 3rem;
+    }
+    .sightings ul {
+      list-style: none;
+      margin-top: 1rem;
+    }
+    .sightings li {
+      background: rgba(255, 255, 255, 0.1);
+      margin-bottom: 0.5rem;
+      padding: 0.75rem 1rem;
+      border-radius: 4px;
+    }
+    footer {
+      text-align: center;
+      padding: 2rem 1rem;
+      font-size: 0.9rem;
+      color: #555;
+    }
+    @media (max-width: 600px) {
+      header h1 {
+        font-size: 2rem;
+      }
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <h1>Whales of the California Coast</h1>
+  <p>Meet the gentle giants that migrate past our shores</p>
+</header>
+
+<nav>
+  <a href="#species">Species</a>
+  <a href="#migration">Migration</a>
+  <a href="#watching">Where to Watch</a>
+  <a href="#conservation">Conservation</a>
+</nav>
+
+<section id="species">
+  <h2>Common Species</h2>
+  <div class="species-grid">
+    <div class="card">
+      <img src="https://upload.wikimedia.org/wikipedia/commons/6/6e/Gray_whale_noaa.jpg" alt="Gray whale">
+      <div class="card-body">
+        <h3>Gray Whale</h3>
+        <p>20–45 ft long. Round-trip migration of ~12,000 mi, one of the longest of any mammal. Best seen Dec–Apr.</p>
+      </div>
+    </div>
+    <div class="card">
+      <img src="https://upload.wikimedia.org/wikipedia/commons/6/68/Bluewhale877.jpg" alt="Blue whale">
+      <div class="card-body">
+        <h3>Blue Whale</h3>
+        <p>Up to 100 ft—the largest animal ever. Feeds almost exclusively on krill. Peak season Jun–Oct.</p>
+      </div>
+    </div>
+    <div class="card">
+      <img src="https://upload.wikimedia.org/wikipedia/commons/7/7b/Humpback_stellwagen_edit.jpg" alt="Humpback whale">
+      <div class="card-body">
+        <h3>Humpback Whale</h3>
+        <p>Known for breaching and complex songs. 45–50 ft long. Seen May–Nov as they detour to feed.</p>
+      </div>
+    </div>
+    <div class="card">
+      <img src="https://upload.wikimedia.org/wikipedia/commons/1/12/Minke_whale_noaa.jpg" alt="Minke whale">
+      <div class="card-body">
+        <h3>Minke Whale</h3>
+        <p>Smallest baleen whale in CA waters (23–35 ft). Fast and curious—often approach boats.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="migration">
+  <h2>Migration Timeline</h2>
+  <ul>
+    <li><strong>Dec–Feb:</strong> South-bound gray whales to Baja lagoons.</li>
+    <li><strong>Mar–Apr:</strong> North-bound gray whales with calves.</li>
+    <li><strong>May–Nov:</strong> Blue & humpback whales arrive to feast on krill and anchovies.</li>
+  </ul>
+</section>
+
+<section id="watching">
+  <h2>Top Shore & Boat Vantage Points</h2>
+  <ul>
+    <li><strong>Point Reyes (Tomales Bay):</strong> 30-mi viewing distance; ranger-led programs.</li>
+    <li><strong>Monterey Bay:</strong> Submarine canyon close to shore; year-round trips.</li>
+    <li><strong>Channel Islands (Ventura):</strong> Blues & humpbacks in summer.</li>
+    <li><strong>Big Sur:</strong> Clifftop pull-outs along Hwy 1 for gray whales.</li>
+  </ul>
+  <p><strong>Tips:</strong> Bring binoculars, dress in layers, check <a href="https://www.weather.gov" target="_blank" rel="noopener">marine forecast</a>, and always stay 100 yd from whales (federal law).</p>
+</section>
+
+<section id="conservation">
+  <h2>How You Can Help</h2>
+  <ul>
+    <li>Choose <a href="https://whaleanddolphinconservation.org" target="_blank" rel="noopener">Whale-Site Certified</a> tour operators.</li>
+    <li>Reduce plastic use—whales ingest microplastics.</li>
+    <li>Support Marine Sanctuaries & <a href="https://www.nprb.org" target="_blank" rel="noopener">research funding</a>.</li>
+    <li>Report entanglements to NOAA: 1-877-SOS-WHALe.</li>
+  </ul>
+</section>
+
+<div class="sightings">
+  <h2>Recent Sightings (Monterey Bay – last 7 days)</h2>
+  <ul id="sightings-list">
+    <li>Loading…</li>
+  </ul>
+  <p style="margin-top:1rem;font-size:0.9rem;">Data refreshed nightly from <a href="https://montereybay.whalefinder.org" target="_blank" rel="noopener" style="color:var(--accent)">WhaleFinder API</a></p>
+</div>
+
+<footer>
+  &copy; <span id="year"></span> Whales of the California Coast.  
+  Text & images are public domain or Creative Commons.  
+  Built with ❤️ for the ocean.
+</footer>
+
+<script>
+  // Dynamic year in footer
+  document.getElementById('year').textContent = new Date().getFullYear();
+
+  // Optional: live sightings feed (replace with your own endpoint)
+  // This demo uses a free mock endpoint; remove if you don’t want it.
+  fetch('https://montereybay.whalefinder.org/api/v1/sightings?limit=5')
+    .then(r => r.json())
+    .then(data => {
+      const list = document.getElementById('sightings-list');
+      list.innerHTML = '';
+      data.forEach(s => {
+        const li = document.createElement('li');
+        li.textContent = `${s.species} – ${s.location} (${new Date(s.date).toLocaleDateString()})`;
+        list.appendChild(li);
+      });
+    })
+    .catch(() => {
+      document.getElementById('sightings-list').innerHTML =
+        '<li>API temporarily unavailable—check back later.</li>';
+    });
+</script>
+
+</body>
+</html>
